@@ -14,7 +14,7 @@ I build domain-grounded AI systems that bridge physical/engineering constraints,
 | Pillar | Focus Area | Repository / Status |
 | :--- | :--- | :--- |
 | **1. MRO Ontology + IIoT / Edge AI** | NASA C-MAPSS FD001, DuckDB SQL, PyTorch → ONNX INT8, FAA Knowledge Graph, Commercial METRIC | [`aircraft-mro-ontology`](https://github.com/kayajeong26/aircraft-mro-ontology) (**Live**) |
-| **2. Applied NLP & Text Corpus Systems** | Turn-Aware CoT + Pydantic coding (`SSRN 4266088`) & SERVQUAL Airport Review Corpus Dashboard | [`when-losers-talk-nlp`](https://github.com/kayajeong26/when-losers-talk-nlp) (**Live**) · Airport SERVQUAL *(In Design)* |
+| **2. Applied NLP & Text Corpus Systems** | Turn-Aware CoT + Pydantic coding (`SSRN 4266088`) & SERVQUAL Airport Review BI Dashboard (17,721 reviews) | [`when-losers-talk-nlp`](https://github.com/kayajeong26/when-losers-talk-nlp) · [`airport-servqual-nlp`](https://github.com/kayajeong26/airport-servqual-nlp) (**Live**) |
 | **3. Core ML (Pricing & Airfoil)** | ~131K airline dynamic pricing (CFD gradient, SHAP) & Airfoil surrogate UQ | *In Preparation* |
 | **4. UChicago MS-ADS Coursework** | Applied statistics, ML systems, and reproducible data engineering case studies | *In Preparation* |
 
