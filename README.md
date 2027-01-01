@@ -1,6 +1,6 @@
 ### Hi, I'm Kaya Jeong
 
-**Applied Data Scientist & Aerospace Systems Engineer** · MS in Applied Data Science, University of Chicago
+**Applied Data Scientist & Forward Deployment Engineer** · MS in Applied Data Science, University of Chicago
 
 I build domain-grounded AI systems that bridge physical/engineering constraints, operational tacit knowledge, and lightweight edge or multi-agent architectures across **Industrial IoT**, **Aerospace MRO**, **Physics-Informed ML**, and **Human-AI Collaboration**.
 
